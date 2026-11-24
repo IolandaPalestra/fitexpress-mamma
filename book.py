@@ -73,7 +73,7 @@ def find_event(c, day, name, start):
     return None
 
 def is_limit(t): return "limit" in t or "giorni" in t
-def is_full(t): return any(k in t for k in ("complet","esaurit","full","nessun posto","posti non"))
+def is_full(t): return any(k in t for k in ("complet","esaurit","full","nessun posto","posti non","capienza","pieno"))
 
 def book_all(c, targets, deadline):
     """targets: list of dict(eid,name,wl). Tenta in round-robin finche' ok o errore definitivo."""
